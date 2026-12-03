@@ -51,5 +51,12 @@
     "@babel/preset-typescript": "^7.22.5",
     "@types/jest": "^29.5.3",
     "jest": "^27.5.1"
+  },
+  "overrides": {
+    "tailwindcss": {
+      "postcss-load-config": "^4.0.2"
+    },
+    "underscore": "^1.13.8",
+    "websocket-driver": "^0.8.3"
   }
 }
